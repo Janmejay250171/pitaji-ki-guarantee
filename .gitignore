@@ -1,0 +1,20 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+.vite/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
+
+# Temporary Python / Playwright / video compositing artifacts
+__pycache__/
+*.pyc
+_temp_audio.wav
+_temp_video.mp4
+keyframe_*.png
+slide_*_preview.png
