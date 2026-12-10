@@ -343,8 +343,12 @@ export default function App() {
         <div className="mx-auto max-w-7xl px-4 py-5 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex items-start gap-3.5 sm:items-center">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#1B7A56] shadow-inner ring-2 ring-white/20">
-                <Shield className="h-6 w-6 text-white" />
+              <div className="flex h-14 w-12 shrink-0 items-center justify-center">
+                <img
+                  src="/pitaji-shield-crest.png"
+                  alt="Pitaji Ki Guarantee Shield Crest"
+                  className="h-14 w-auto object-contain drop-shadow-[0_4px_10px_rgba(0,0,0,0.35)]"
+                />
               </div>
               <div>
                 <div className="flex flex-wrap items-center gap-2.5">
@@ -797,13 +801,19 @@ export default function App() {
                   {/* Certificate Body */}
                   <div className="space-y-3 p-4">
                     <div
-                      className="rounded-xl border-2 border-[#142850]/20 bg-white p-3.5 shadow-sm ring-1 ring-inset ring-[#1B7A56]/15"
+                      className="relative overflow-hidden rounded-xl border-2 border-[#142850]/20 bg-white p-3.5 shadow-sm ring-1 ring-inset ring-[#1B7A56]/15"
                       style={{
                         backgroundImage:
                           'repeating-linear-gradient(45deg, rgba(20,40,80,0.025) 0px, rgba(20,40,80,0.025) 2px, transparent 2px, transparent 8px)',
                       }}
                     >
-                      <div className="flex items-start justify-between gap-2 border-b border-[#142850]/10 pb-2">
+                      <img
+                        src="/pitaji-shield-crest.png"
+                        alt=""
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -bottom-3 -right-2 h-24 w-auto opacity-[0.06] select-none"
+                      />
+                      <div className="relative flex items-start justify-between gap-2 border-b border-[#142850]/10 pb-2">
                         <div>
                           <p className="text-[10px] font-bold uppercase tracking-wider text-[#142850]/60">
                             SBI Life Insurance Co. Ltd.
@@ -815,9 +825,11 @@ export default function App() {
                             DIGITALLY SIGNED • IRDAI COMPLIANT
                           </span>
                         </div>
-                        <BadgeCheck
-                          className={`h-5 w-5 shrink-0 ${
-                            isShielded ? 'text-[#1B7A56]' : 'text-[#142850]/30'
+                        <img
+                          src="/pitaji-shield-crest.png"
+                          alt="Official Guarantee Shield Seal"
+                          className={`h-9 w-auto shrink-0 transition-opacity duration-300 ${
+                            isShielded ? 'opacity-100' : 'opacity-35 grayscale'
                           }`}
                         />
                       </div>

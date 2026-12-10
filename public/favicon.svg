@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 76" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="8" y1="4" x2="56" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6D365"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#A67C00"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3L59 13.5V35C59 53.5 47 66.5 32 73C17 66.5 5 53.5 5 35V13.5L32 3Z" fill="url(#gold)"/>
+  <path d="M32 7.5L54.5 16.5V35C54.5 50.8 44.5 62.2 32 68C19.5 62.2 9.5 50.8 9.5 35V16.5L32 7.5Z" fill="#1B7A56"/>
+  <path d="M32 11.5L50.5 19V35C50.5 48.2 42 58.2 32 63.4C22 58.2 13.5 48.2 13.5 35V19L32 11.5Z" fill="#142850" stroke="url(#gold)" stroke-width="1.5"/>
+  <!-- Tree crown -->
+  <path d="M32 32V23M32 27L27 23M32 26L37 22M32 23L29 18M32 23L35 18" stroke="#F6D365" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="32" cy="17" r="2" fill="#F6D365"/>
+  <circle cx="26" cy="21" r="1.8" fill="#F6D365"/>
+  <circle cx="38" cy="21" r="1.8" fill="#F6D365"/>
+  <circle cx="28.5" cy="17" r="1.5" fill="#F6D365"/>
+  <circle cx="35.5" cy="17" r="1.5" fill="#F6D365"/>
+  <!-- Handshake arc -->
+  <path d="M16 32L28 38.5C30.5 39.8 33.5 39.8 36 38.5L48 32" stroke="#F6D365" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22 42.5L30.5 47.5C32 48.3 34 48 35.2 47L42.5 41" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
